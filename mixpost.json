@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/inovector/mixpost-cli/releases/download/v0.3.0/mixpost_0.3.0_windows_amd64.zip",
+            "url": "https://github.com/inovector/mixpost-cli/releases/download/v0.4.0/mixpost_0.4.0_windows_amd64.zip",
             "bin": [
                 "mixpost.exe"
             ],
-            "hash": "3306e73bf1aefea15cda8e03a2d93e1a2c5a684cc23543e3d7061e1f0f225030"
+            "hash": "ed058149728076b244b27eb9d102c1a3d3a9b0614e5c68e71e4f546a0ae7a2a0"
         },
         "arm64": {
-            "url": "https://github.com/inovector/mixpost-cli/releases/download/v0.3.0/mixpost_0.3.0_windows_arm64.zip",
+            "url": "https://github.com/inovector/mixpost-cli/releases/download/v0.4.0/mixpost_0.4.0_windows_arm64.zip",
             "bin": [
                 "mixpost.exe"
             ],
-            "hash": "f5081912c455e8d60fa2bfb0e73c512d06716c481e9a96aa0de571eba7bba528"
+            "hash": "f59816a0d001d71ef52054057b05fef8cc4adb4c91df32327c7d4b9051c87ff4"
         }
     },
     "homepage": "https://mixpost.app",
